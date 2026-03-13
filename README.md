@@ -98,20 +98,3 @@ The server exposes protected-resource metadata at:
 
 - `GET /.well-known/oauth-protected-resource`
 
-## Current Limitations
-
-- CORS is set to allow all origins (`*`) for development convenience.
-- Note titles are globally unique in the current database model.
-- Some text and naming in tool responses can be polished.
-
-## Recommended Next Improvements
-
-- Move all secrets/tokens to env variables.
-- Restrict CORS to trusted origins.
-- Add tests for MCP tool behavior and auth flows.
-- Add migration management (Alembic) for database schema changes.
-- Add Docker setup for one-command local startup.
-
-## License
-
-Add your preferred license here (for example, MIT).
